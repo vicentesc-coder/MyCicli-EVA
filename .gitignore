@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.navigation/
+
+# Configuración local (ruta del SDK de cada computador)
+local.properties
+
+# Compilación nativa
+.externalNativeBuild/
+.cxx/
+
+# Archivos generados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Firmas
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos de la firma
+keystore.properties
+firma/
